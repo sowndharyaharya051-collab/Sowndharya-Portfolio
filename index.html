@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sowndharya E | Aspiring AI Engineer &amp; Software Developer</title>
+  <meta name="description" content="Portfolio of Sowndharya E — Aspiring AI Engineer, Software Developer, and B.Tech Artificial Intelligence &amp; Data Science Undergraduate. Explore AI, ML, Software Development, and Data Analytics projects." />
+  <meta name="author" content="Sowndharya E" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Sowndharya E | Aspiring AI Engineer &amp; Software Developer" />
+  <meta property="og:description" content="Third-year B.Tech AI &amp; DS student building AI-powered applications, REST APIs, and data analytics solutions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Devicon for clean technology logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <canvas id="bg-neural-canvas" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Sticky Responsive Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Sowndharya E Home">
+        <span class="brand-mark" aria-hidden="true">SE</span>
+        <span class="brand-name">Sowndharya E</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle light or dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Download Resume CTA temporarily hidden until sanitized 4-project PDF is added to assets/resume/Sowndharya_E_Resume.pdf -->
+        <button type="button" class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Entry-Level IT Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sowndharya E</span>
+          </h1>
+
+          <p class="hero-headline">
+            Aspiring AI Engineer | Software Developer | AI &amp; DS Undergraduate
+          </p>
+
+          <p class="hero-intro">
+            Third-year B.Tech Artificial Intelligence and Data Science student (CGPA 8.63/10) building AI-powered applications with Python, Flask, FastAPI, and the Gemini API, backed by hands-on experience in Generative AI, Machine Learning, RAG pipelines, and Data Analytics.
+          </p>
+
+          <div class="hero-cta">
+            <!-- Download Resume CTA temporarily hidden until sanitized 4-project PDF is added -->
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/sowndharya-e-634738364" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://github.com/sowndharyaharya051-collab" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="mailto:sowndharyaharya051@gmail.com" class="social-pill" aria-label="Email Sowndharya E">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <img
+              src="assets/images/profile.jpg"
+              alt="Professional portrait of Sowndharya E"
+              class="profile-img"
+              width="420"
+              height="520"
+            />
+            <div class="floating-card floating-card-top">
+              <span class="fc-label">CGPA</span>
+              <span class="fc-value">8.63 / 10</span>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <span class="fc-label">Focus Areas</span>
+              <span class="fc-value">AI · Backend · Analytics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me & Education Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Bridging AI Engineering, Software Development &amp; Data</h2>
+          <p class="section-subtitle">
+            Undergraduate AI &amp; Data Science student focused on building practical, reliable, and user-centered software systems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative card reveal">
+            <h3>Professional Profile</h3>
+            <p>
+              I am a third-year <strong>B.Tech Artificial Intelligence and Data Science</strong> student at <strong>Shree Venkateshwara Hi-Tech Engineering College</strong> with a strong academic record (<strong>CGPA 8.63/10</strong>) and hands-on experience across <strong>AI engineering, full-stack web development, and data analytics</strong>.
+            </p>
+            <p>
+              Through my internships in <strong>Generative AI</strong> at Object Automation System Solutions Pvt. Ltd. and <strong>Data Analytics</strong> at CodeAlpha, I have worked on prompt engineering, API integrations, structured dataset cleaning, exploratory data analysis, and KPI reporting.
+            </p>
+            <p>
+              My project work spans building full-stack Python applications with <strong>Flask</strong> and <strong>FastAPI</strong>, integrating <strong>RAG pipelines</strong> using <strong>ChromaDB</strong> and the <strong>Gemini API</strong>, validating APIs with automated tests, and designing interactive <strong>Power BI</strong> dashboards. Known for strong problem-solving, analytical thinking, and adaptability, I am eager to contribute to impactful software and AI engineering teams in internship and entry-level IT roles.
+            </p>
+
+            <div class="soft-skills-row">
+              <span class="meta-label">Core Strengths:</span>
+              <div class="chip-list">
+                <span class="chip">Problem-Solving</span>
+                <span class="chip">Analytical Thinking</span>
+                <span class="chip">Teamwork</span>
+                <span class="chip">Adaptability</span>
+                <span class="chip">Communication</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <!-- Academic Snapshot Cards -->
+            <div class="stats-grid reveal">
+              <div class="stat-card">
+                <span class="stat-label">Current CGPA</span>
+                <strong class="stat-value">8.63 / 10</strong>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Academic Year</span>
+                <strong class="stat-value">Third Year</strong>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Expected Graduation</span>
+                <strong class="stat-value">2028</strong>
+              </div>
+              <div class="stat-card">
+                <span class="stat-label">Languages</span>
+                <strong class="stat-value">Tamil, English</strong>
+              </div>
+            </div>
+
+            <!-- Undergraduate Education Card -->
+            <article class="education-card card reveal" aria-label="Undergraduate Education">
+              <div class="edu-header">
+                <span class="edu-badge">Undergraduate Education</span>
+                <span class="edu-year">Expected 2028</span>
+              </div>
+              <h3>Bachelor of Technology (B.Tech)</h3>
+              <p class="edu-spec">Artificial Intelligence and Data Science</p>
+              <p class="edu-college">Shree Venkateshwara Hi-Tech Engineering College, Gobichettipalayam, Tamil Nadu</p>
+              <div class="edu-meta">
+                <span><strong>Year:</strong> Third Year</span>
+                <span><strong>CGPA:</strong> 8.63 / 10</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Skills</span>
+          <h2 class="section-title">Technologies &amp; Engineering Stack</h2>
+          <p class="section-subtitle">
+            Verified technical capabilities across software development, AI/ML engineering, databases, and data analytics.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Programming Languages</h3>
+            <div class="skill-items">
+              <span class="skill-pill"><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</span>
+              <span class="skill-pill"><i class="devicon-java-plain colored" aria-hidden="true"></i>Java</span>
+              <span class="skill-pill"><i class="devicon-c-plain colored" aria-hidden="true"></i>C (Basic)</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Frontend Development</h3>
+            <div class="skill-items">
+              <span class="skill-pill"><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML</span>
+              <span class="skill-pill"><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS</span>
+              <span class="skill-pill"><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Backend Development</h3>
+            <div class="skill-items">
+              <span class="skill-pill"><i class="devicon-flask-original" aria-hidden="true"></i>Flask</span>
+              <span class="skill-pill"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i>FastAPI</span>
+              <span class="skill-pill">REST APIs</span>
+              <span class="skill-pill">API Integration</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Databases</h3>
+            <div class="skill-items">
+              <span class="skill-pill"><i class="devicon-sqlite-plain colored" aria-hidden="true"></i>SQLite</span>
+              <span class="skill-pill">ChromaDB</span>
+              <span class="skill-pill"><i class="devicon-azuresqldatabase-plain colored" aria-hidden="true"></i>SQL (Basic)</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Artificial Intelligence</h3>
+            <div class="skill-items">
+              <span class="skill-pill">Generative AI</span>
+              <span class="skill-pill">LLMs</span>
+              <span class="skill-pill">NLP</span>
+              <span class="skill-pill">RAG</span>
+              <span class="skill-pill">Gemini API</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Machine Learning</h3>
+            <div class="skill-items">
+              <span class="skill-pill">Regression</span>
+              <span class="skill-pill">Classification</span>
+              <span class="skill-pill">Random Forest</span>
+              <span class="skill-pill">Model Evaluation</span>
+              <span class="skill-pill">ANN / CNN / RNN (Fundamentals)</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Data Analytics</h3>
+            <div class="skill-items">
+              <span class="skill-pill"><i class="devicon-pandas-plain colored" aria-hidden="true"></i>Pandas</span>
+              <span class="skill-pill"><i class="devicon-numpy-plain colored" aria-hidden="true"></i>NumPy</span>
+              <span class="skill-pill"><i class="devicon-matplotlib-plain colored" aria-hidden="true"></i>Matplotlib</span>
+              <span class="skill-pill"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i>Scikit-learn</span>
+              <span class="skill-pill">EDA</span>
+              <span class="skill-pill">Data Cleaning</span>
+              <span class="skill-pill">Power BI</span>
+              <span class="skill-pill">Microsoft Excel</span>
+              <span class="skill-pill">DAX (Fundamentals)</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Libraries &amp; Frameworks</h3>
+            <div class="skill-items">
+              <span class="skill-pill"><i class="devicon-flask-original" aria-hidden="true"></i>Flask</span>
+              <span class="skill-pill"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i>FastAPI</span>
+              <span class="skill-pill"><i class="devicon-pandas-plain colored" aria-hidden="true"></i>Pandas</span>
+              <span class="skill-pill"><i class="devicon-numpy-plain colored" aria-hidden="true"></i>NumPy</span>
+              <span class="skill-pill"><i class="devicon-matplotlib-plain colored" aria-hidden="true"></i>Matplotlib</span>
+              <span class="skill-pill"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i>Scikit-learn</span>
+              <span class="skill-pill">ChromaDB</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <h3 class="skill-cat">Development Tools</h3>
+            <div class="skill-items">
+              <span class="skill-pill"><i class="devicon-vscode-plain colored" aria-hidden="true"></i>VS Code</span>
+              <span class="skill-pill"><i class="devicon-git-plain colored" aria-hidden="true"></i>Git</span>
+              <span class="skill-pill"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</span>
+              <span class="skill-pill"><i class="devicon-jupyter-plain colored" aria-hidden="true"></i>Jupyter Notebook</span>
+              <span class="skill-pill">Google Colab</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Experience Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <p class="section-subtitle">
+            Industry and virtual internship exposure applying Generative AI, API integration, and Data Analytics.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Internship 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Generative AI Intern</h3>
+                  <p class="timeline-company">Object Automation System Solutions Pvt. Ltd.</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="meta-badge">June 2026 – July 2026</span>
+                  <span class="meta-location">Chennai · Onsite / Industry</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Worked on Generative AI workflows and prompt engineering fundamentals to support automated system solutions and AI-driven workflow optimization.
+              </p>
+              <ul class="timeline-list">
+                <li>Explored Generative AI, Large Language Models (LLMs), and prompt engineering fundamentals for automated system solutions and workflow optimization.</li>
+                <li>Gained hands-on exposure to AI tools and API integration for AI-powered applications.</li>
+              </ul>
+              <div class="timeline-footer">
+                <div class="chip-list">
+                  <span class="chip">Generative AI</span>
+                  <span class="chip">LLMs</span>
+                  <span class="chip">Prompt Engineering</span>
+                  <span class="chip">API Integration</span>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm view-cert-btn"
+                  data-cert-src="assets/certificates/object-automation-internship.jpeg"
+                  data-cert-title="Generative AI Internship – Certificate of Internship"
+                  data-cert-issuer="Object Automation System Solutions Pvt. Ltd., Chennai · June – July 2026 · Issued 13 August 2026 (Sanitized public copy)"
+                >
+                  View Certificate
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Internship 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Data Analytics Intern</h3>
+                  <p class="timeline-company">CodeAlpha</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="meta-badge">December 2025 – January 2026</span>
+                  <span class="meta-location">Virtual Internship</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Completed a structured virtual internship focused on dataset preprocessing, exploratory data analysis, and visual reporting.
+              </p>
+              <ul class="timeline-list">
+                <li>Cleaned and preprocessed structured datasets for analysis.</li>
+                <li>Performed exploratory data analysis (EDA) to extract actionable insights.</li>
+                <li>Presented findings through visualizations and dashboards to support analytical reporting.</li>
+              </ul>
+              <div class="timeline-footer">
+                <div class="chip-list">
+                  <span class="chip">Data Cleaning</span>
+                  <span class="chip">EDA</span>
+                  <span class="chip">Data Visualization</span>
+                  <span class="chip">Analytical Reporting</span>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm view-cert-btn"
+                  data-cert-src="assets/certificates/codealpha-internship.jpeg"
+                  data-cert-title="Data Analytics Virtual Internship – Certificate of Completion"
+                  data-cert-issuer="CodeAlpha · Issued 12 January 2026 (Sanitized public copy)"
+                >
+                  View Certificate
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Strictly 4 Specified Projects) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">Featured Technical Projects</h2>
+          <p class="section-subtitle">
+            Four core projects spanning AI-powered web systems, NLP REST APIs, Business Intelligence dashboards, and real-time news verification.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card reveal">
+            <div class="project-banner project-banner-ai">
+              <span class="project-status status-complete">Completed</span>
+              <div class="project-banner-icon" aria-hidden="true">AI · RAG · Flask</div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">StudentBot – AI-Powered Student Management System</h3>
+              <p class="project-desc">
+                Full-stack student management system featuring role-based authentication, attendance tracking, ML performance prediction, study plan recommendations, and a RAG document chatbot.
+              </p>
+              <ul class="project-highlights">
+                <li>Role-based auth, attendance &amp; performance analytics</li>
+                <li>ML performance prediction &amp; study recommendations</li>
+                <li>RAG chatbot (ChromaDB + Gemini API) over PDF/CSV/Excel/DOCX</li>
+              </ul>
+              <div class="chip-list">
+                <span class="chip">Python</span>
+                <span class="chip">Flask</span>
+                <span class="chip">SQLite</span>
+                <span class="chip">Scikit-learn</span>
+                <span class="chip">Gemini API</span>
+                <span class="chip">ChromaDB</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project-id="studentbot">
+                  View Details
+                </button>
+                <a href="https://github.com/sowndharyaharya051-collab/StudentBot-AI" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card reveal">
+            <div class="project-banner project-banner-nlp">
+              <span class="project-status status-complete">Completed · 48 Tests</span>
+              <div class="project-banner-icon" aria-hidden="true">NLP · FastAPI</div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI Resume Skill Gap Analyzer</h3>
+              <p class="project-desc">
+                NLP-driven web application that compares candidate resumes (PDF, DOCX, TXT) against target job descriptions, prioritizes missing skills, and generates structured learning roadmaps.
+              </p>
+              <ul class="project-highlights">
+                <li>Multi-format resume parsing (PDF, DOCX, TXT)</li>
+                <li>Skill gap prioritization &amp; learning roadmap generation</li>
+                <li>FastAPI REST endpoints validated with 48 automated tests</li>
+              </ul>
+              <div class="chip-list">
+                <span class="chip">Python</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">NLP</span>
+                <span class="chip">REST APIs</span>
+                <span class="chip">HTML/CSS/JS</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project-id="skill-gap">
+                  View Details
+                </button>
+                <a href="https://github.com/sowndharyaharya051-collab/AI-Resume-Skill-Gap-Analyzer" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card reveal">
+            <div class="project-banner project-banner-bi">
+              <span class="project-status status-complete">Completed</span>
+              <div class="project-banner-icon" aria-hidden="true">Power BI · DAX</div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Business Data Analytics Dashboard</h3>
+              <p class="project-desc">
+                Interactive Power BI business intelligence dashboards analyzing sales and profitability trends across financial and retail datasets with data cleaning and exploratory analysis.
+              </p>
+              <ul class="project-highlights">
+                <li>Data cleaning &amp; EDA on financial and retail datasets</li>
+                <li>Custom KPIs, DAX measures &amp; forecasting visuals</li>
+                <li>Interactive drill-through pages, bookmarks &amp; filters</li>
+              </ul>
+              <div class="chip-list">
+                <span class="chip">Microsoft Power BI</span>
+                <span class="chip">Microsoft Excel</span>
+                <span class="chip">DAX</span>
+                <span class="chip">EDA</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project-id="business-bi">
+                  View Details
+                </button>
+                <a href="https://github.com/sowndharyaharya051-collab/CodeAlpha_tasks/tree/main/CodeAlpha_DataVisualization" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card card reveal">
+            <div class="project-banner project-banner-concept">
+              <span class="project-status status-complete">Completed</span>
+              <div class="project-banner-icon" aria-hidden="true">FastAPI · React · Groq</div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Finding the News – AI-Powered News Verification</h3>
+              <p class="project-desc">
+                AI-powered real-time news verification and fact-checking platform that cross-examines online claims against live multi-source web evidence using Groq LLMs, FastAPI, React, and SQLite.
+              </p>
+              <ul class="project-highlights">
+                <li>Evidence-first AI reasoning grounded in live web search &amp; webpage passages</li>
+                <li>Multi-modal input: text, URLs, PDF/DOCX/PPTX/TXT, image OCR &amp; voice</li>
+                <li>Contradiction detection, entity timelines &amp; JWT user history isolation</li>
+              </ul>
+              <div class="chip-list">
+                <span class="chip">Python</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">React.js</span>
+                <span class="chip">Groq API</span>
+                <span class="chip">SQLite</span>
+                <span class="chip">Tailwind CSS</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm view-project-btn" data-project-id="finding-the-news">
+                  View Details
+                </button>
+                <a href="https://github.com/sowndharyaharya051-collab/finding-the-news" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Certifications</span>
+          <h2 class="section-title">Verified Certifications</h2>
+          <p class="section-subtitle">
+            Academic, industry, and co-curricular certifications with inspectable credential previews.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certificates/nptel-genai-cv.jpeg" alt="NPTEL Generative AI for Computer Vision Certificate" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-badge">Elite · 78%</span>
+              <h3>Generative AI for Computer Vision</h3>
+              <p class="cert-issuer">NPTEL (IIT Guwahati)</p>
+              <p class="cert-date">July – October 2026 (12-week course)</p>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-src="assets/certificates/nptel-genai-cv.jpeg"
+                data-cert-title="Generative AI for Computer Vision"
+                data-cert-issuer="NPTEL (IIT Guwahati) · Elite, Consolidated Score: 78% · Jul–Oct 2026 (Sanitized public copy)"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certificates/object-automation-internship.jpeg" alt="Object Automation Generative AI Internship Certificate" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-badge">Internship</span>
+              <h3>Gen-AI Internship Certificate</h3>
+              <p class="cert-issuer">Object Automation System Solutions Pvt. Ltd.</p>
+              <p class="cert-date">Issued August 2026 · Chennai</p>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-src="assets/certificates/object-automation-internship.jpeg"
+                data-cert-title="Generative AI Internship – Certificate of Internship"
+                data-cert-issuer="Object Automation System Solutions Pvt. Ltd., Chennai · June – July 2026 · Issued 13 August 2026 (Sanitized public copy)"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="cert-card card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/certificates/codealpha-internship.jpeg" alt="CodeAlpha Data Analytics Virtual Internship Certificate" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-badge">Completion</span>
+              <h3>Data Analytics Virtual Internship</h3>
+              <p class="cert-issuer">CodeAlpha</p>
+              <p class="cert-date">Issued January 2026</p>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-src="assets/certificates/codealpha-internship.jpeg"
+                data-cert-title="Data Analytics Virtual Internship – Certificate of Completion"
+                data-cert-issuer="CodeAlpha · 10 Dec 2025 – 10 Jan 2026 · Issued 12 Jan 2026 (Sanitized public copy)"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hackathons & Achievements Section -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Hackathons &amp; Events</span>
+          <h2 class="section-title">Hackathons, Exhibitions &amp; Technical Participation</h2>
+          <p class="section-subtitle">
+            Active participation in 24-hour hackathons, national technical project exhibitions, paper presentations, and hands-on engineering workshops.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card card reveal">
+            <div class="ach-top">
+              <span class="ach-status">Participant</span>
+              <span class="ach-date">19–20 Sept 2026</span>
+            </div>
+            <h3>Quantexa – 24 Hours Hackathon</h3>
+            <p class="ach-org">HackHere · SNS Innovation Hub, Coimbatore</p>
+            <p class="ach-desc">
+              Collaborated in a 24-hour rapid prototyping hackathon focused on building innovative technology solutions under time constraints.
+            </p>
+            <button
+              type="button"
+              class="btn btn-outline btn-sm view-cert-btn"
+              data-cert-src="assets/certificates/quantexa-hackathon.jpeg"
+              data-cert-title="Quantexa – 24 Hours Hackathon (Participant)"
+              data-cert-issuer="HackHere · SNS Innovation Hub, Coimbatore · 19–20 September 2026"
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <article class="achievement-card card reveal">
+            <div class="ach-top">
+              <span class="ach-status">Participant</span>
+              <span class="ach-date">13 Sept 2025</span>
+            </div>
+            <h3>TECHNOMIND-2K25 – Technical Project Exhibition</h3>
+            <p class="ach-org">Karpagam Institute of Technology, Coimbatore</p>
+            <p class="ach-project"><strong>Presented Project:</strong> Pesticide Detector</p>
+            <p class="ach-desc">
+              Presented the <em>Pesticide Detector</em> project at the National Level Technical Project Exhibition organized by the Research and Development Cell.
+            </p>
+            <button
+              type="button"
+              class="btn btn-outline btn-sm view-cert-btn"
+              data-cert-src="assets/certificates/technomind-karpagam.jpeg"
+              data-cert-title="TECHNOMIND-2K25 – National Level Technical Project Exhibition"
+              data-cert-issuer="Karpagam Institute of Technology, Coimbatore · Project: Pesticide Detector · 13 Sept 2025"
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <article class="achievement-card card reveal">
+            <div class="ach-top">
+              <span class="ach-status">Participant</span>
+              <span class="ach-date">29 Mar 2025</span>
+            </div>
+            <h3>ELECT-ERA'25 – Industrial 4.0 Workshop</h3>
+            <p class="ach-org">Coimbatore Institute of Technology (Dept. of EEE)</p>
+            <p class="ach-project"><strong>Workshop:</strong> Transforming Tomorrow – Industrial 4.0</p>
+            <p class="ach-desc">
+              Participated in a national-level technical symposium workshop exploring Industry 4.0 automation and emerging engineering trends.
+            </p>
+            <button
+              type="button"
+              class="btn btn-outline btn-sm view-cert-btn"
+              data-cert-src="assets/certificates/electera-cit.jpeg"
+              data-cert-title="ELECT-ERA'25 – Transforming Tomorrow: Industrial 4.0 Workshop"
+              data-cert-issuer="Coimbatore Institute of Technology · 29 March 2025"
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <article class="achievement-card card reveal">
+            <div class="ach-top">
+              <span class="ach-status">Participant</span>
+              <span class="ach-date">16 Nov 2024</span>
+            </div>
+            <h3>19th National Level Technical Symposium – 2K24</h3>
+            <p class="ach-org">Sasurie College of Engineering</p>
+            <p class="ach-project"><strong>Event:</strong> Paper Presentation and Quiz</p>
+            <p class="ach-desc">
+              Participated in the technical Paper Presentation and Quiz competition during the 19th National Level Technical Symposium.
+            </p>
+            <button
+              type="button"
+              class="btn btn-outline btn-sm view-cert-btn"
+              data-cert-src="assets/certificates/symposium-sasurie.jpeg"
+              data-cert-title="19th National Level Technical Symposium – 2K24"
+              data-cert-issuer="Sasurie College of Engineering · Paper Presentation &amp; Quiz · 16 Nov 2024"
+            >
+              View Certificate
+            </button>
+          </article>
+
+          <article class="achievement-card card reveal">
+            <div class="ach-top">
+              <span class="ach-status">Participant</span>
+              <span class="ach-date">05–06 Oct 2026</span>
+            </div>
+            <h3>Demystifying Smartphones: Hands-On Troubleshooting</h3>
+            <p class="ach-org">Shree Venkateshwara Hi-Tech Engineering College &amp; NTCS</p>
+            <p class="ach-desc">
+              Completed a two-day hands-on hardware and troubleshooting workshop organized by the Departments of ECE, EEE, and BME with New Technology Career Solutions.
+            </p>
+            <button
+              type="button"
+              class="btn btn-outline btn-sm view-cert-btn"
+              data-cert-src="assets/certificates/workshop-svhec.jpeg"
+              data-cert-title="Two Days Workshop: Demystifying Smartphones"
+              data-cert-issuer="SVHEC &amp; New Technology Career Solutions · 05–06 October 2026"
+            >
+              View Certificate
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Available for AI/ML internships, software development roles, and collaborative technical projects.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Contact Details</h3>
+            <p class="contact-lead">
+              Feel free to reach out via email, LinkedIn, or the contact form for internship opportunities, campus placements, or project inquiries.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:sowndharyaharya051@gmail.com">sowndharyaharya051@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/sowndharya-e-634738364" target="_blank" rel="noopener noreferrer">linkedin.com/in/sowndharya-e-634738364</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/sowndharyaharya051-collab" target="_blank" rel="noopener noreferrer">github.com/sowndharyaharya051-collab</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span>Tiruppur, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta-card card reveal">
+            <h3>Direct Email Inquiry</h3>
+            <p class="contact-lead">
+              Prefer a direct conversation? Send an email directly from your mail client for internship opportunities, software or AI engineering roles, or technical collaborations. No visitor data is collected or stored on this site.
+            </p>
+            <div class="contact-cta-actions">
+              <a href="mailto:sowndharyaharya051@gmail.com?subject=Portfolio%20Inquiry" class="btn btn-primary" id="send-email-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Send Email</span>
+              </a>
+              <a href="https://www.linkedin.com/in/sowndharya-e-634738364" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Connect on LinkedIn
+              </a>
+              <a href="https://github.com/sowndharyaharya051-collab" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                View GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Sowndharya E</h3>
+        <p>Aspiring AI Engineer | Software Developer | AI &amp; DS Undergraduate</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer Quick Links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/sowndharya-e-634738364" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/sowndharyaharya051-collab" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="mailto:sowndharyaharya051@gmail.com" aria-label="Email">Email</a>
+        <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          ↑ Top
+        </button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year">2026</span> Sowndharya E. Built with verified resume credentials.</p>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" hidden>
+    <div class="modal-backdrop" data-close-modal="project-modal"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-badge" id="pm-status"></span>
+          <h2 id="pm-title" class="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close project details">&times;</button>
+      </div>
+      <div class="modal-body" id="pm-body"></div>
+    </div>
+  </div>
+
+  <!-- Certificate Viewer Modal -->
+  <div class="modal" id="certificate-modal" role="dialog" aria-modal="true" aria-labelledby="cm-title" hidden>
+    <div class="modal-backdrop" data-close-modal="certificate-modal"></div>
+    <div class="modal-dialog modal-xl">
+      <div class="modal-header">
+        <div>
+          <h2 id="cm-title" class="modal-title"></h2>
+          <p id="cm-issuer" class="modal-subtitle"></p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="certificate-modal" aria-label="Close certificate viewer">&times;</button>
+      </div>
+      <div class="modal-body cert-viewer-body">
+        <img id="cm-image" src="" alt="Certificate preview" class="cert-viewer-img" />
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
